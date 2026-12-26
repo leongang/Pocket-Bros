@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pb_bg">#120F0C</color>
+    <color name="pb_surface">#1E1914</color>
+    <color name="pb_surface_elevated">#29221B</color>
+    <color name="pb_stroke">#3E3326</color>
+    <color name="pb_gold">#D9A441</color>
+    <color name="pb_gold_bright">#F0C96F</color>
+    <color name="pb_gold_dark">#8F6520</color>
+    <color name="pb_crimson">#9E3028</color>
+    <color name="pb_green">#4D8B55</color>
+    <color name="pb_text_primary">#F3E6C8</color>
+    <color name="pb_text_secondary">#B7A88E</color>
+</resources>

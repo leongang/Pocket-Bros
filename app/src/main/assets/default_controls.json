@@ -1,0 +1,23 @@
+[
+  { "id": "esc", "label": "Esc", "type": "KEY", "binding": "KEY_ESC", "shape": "ROUND_RECT", "x": 0.05, "y": 0.07, "scale": 0.85, "alpha": 0.62, "isToggle": false },
+  { "id": "hide", "label": "HUD", "type": "TOGGLE_CONTROLS", "binding": "", "shape": "ROUND_RECT", "x": 0.125, "y": 0.07, "scale": 0.85, "alpha": 0.62, "isToggle": true },
+  { "id": "inspect", "label": "Inspect", "type": "TOGGLE_HOVER", "binding": "", "shape": "ROUND_RECT", "x": 0.215, "y": 0.07, "scale": 0.85, "alpha": 0.62, "isToggle": true },
+  { "id": "kb", "label": "KB", "type": "KEYBOARD", "binding": "", "shape": "ROUND_RECT", "x": 0.305, "y": 0.07, "scale": 0.82, "alpha": 0.62, "isToggle": false },
+  { "id": "pause", "label": "Pause", "type": "KEY", "binding": "KEY_SPACE", "shape": "ROUND_RECT", "x": 0.44, "y": 0.07, "scale": 0.85, "alpha": 0.62, "isToggle": false },
+  { "id": "spd1", "label": "1x", "type": "KEY", "binding": "KEY_1", "shape": "CIRCLE", "x": 0.51, "y": 0.07, "scale": 0.82, "alpha": 0.62, "isToggle": false },
+  { "id": "spd2", "label": "2x", "type": "KEY", "binding": "KEY_2", "shape": "CIRCLE", "x": 0.56, "y": 0.07, "scale": 0.82, "alpha": 0.62, "isToggle": false },
+  { "id": "inv", "label": "I", "type": "KEY", "binding": "KEY_I", "shape": "CIRCLE", "x": 0.945, "y": 0.22, "scale": 0.85, "alpha": 0.62, "isToggle": false },
+
+  { "id": "s1", "label": "1", "type": "KEY", "binding": "KEY_1", "shape": "CIRCLE", "x": 0.045, "y": 0.34, "scale": 0.78, "alpha": 0.55, "isToggle": false },
+  { "id": "s2", "label": "2", "type": "KEY", "binding": "KEY_2", "shape": "CIRCLE", "x": 0.045, "y": 0.46, "scale": 0.78, "alpha": 0.55, "isToggle": false },
+  { "id": "s3", "label": "3", "type": "KEY", "binding": "KEY_3", "shape": "CIRCLE", "x": 0.045, "y": 0.58, "scale": 0.78, "alpha": 0.55, "isToggle": false },
+  { "id": "s4", "label": "4", "type": "KEY", "binding": "KEY_4", "shape": "CIRCLE", "x": 0.045, "y": 0.70, "scale": 0.78, "alpha": 0.55, "isToggle": false },
+  { "id": "s5", "label": "5", "type": "KEY", "binding": "KEY_5", "shape": "CIRCLE", "x": 0.045, "y": 0.82, "scale": 0.78, "alpha": 0.55, "isToggle": false },
+
+  { "id": "zoom_in", "label": "+", "type": "SCROLL_UP", "binding": "", "shape": "CIRCLE", "x": 0.945, "y": 0.46, "scale": 0.85, "alpha": 0.60, "isToggle": false },
+  { "id": "zoom_out", "label": "-", "type": "SCROLL_DOWN", "binding": "", "shape": "CIRCLE", "x": 0.945, "y": 0.58, "scale": 0.85, "alpha": 0.60, "isToggle": false },
+  { "id": "alt", "label": "Alt", "type": "KEY", "binding": "KEY_ALT_L", "shape": "ROUND_RECT", "x": 0.855, "y": 0.73, "scale": 0.85, "alpha": 0.62, "isToggle": true },
+  { "id": "rmb", "label": "RMB", "type": "MOUSE_RIGHT", "binding": "", "shape": "CIRCLE", "x": 0.94, "y": 0.73, "scale": 0.95, "alpha": 0.68, "isToggle": false },
+  { "id": "wait", "label": "Wait", "type": "KEY", "binding": "KEY_SPACE", "shape": "ROUND_RECT", "x": 0.80, "y": 0.88, "scale": 0.92, "alpha": 0.68, "isToggle": false },
+  { "id": "end_turn", "label": "End Turn", "type": "KEY", "binding": "KEY_ENTER", "shape": "ROUND_RECT", "x": 0.915, "y": 0.88, "scale": 0.98, "alpha": 0.72, "isToggle": false }
+]

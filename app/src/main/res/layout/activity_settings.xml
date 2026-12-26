@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pb_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:text="Settings"
+            android:textColor="@color/pb_gold_bright"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Resolution"
+            android:textColor="@color/pb_text_primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spResolution"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Vulkan Driver (for Mesa Zink)"
+            android:textColor="@color/pb_text_primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spDriver"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="FEXCore Preset (x86 WoW64)"
+            android:textColor="@color/pb_text_primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spFexPreset"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Performance HUD"
+            android:textColor="@color/pb_text_primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spOverlayMode"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swGl30"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Use OpenGL 3.0+ (-gl30)"
+            android:textColor="@color/pb_text_primary" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swNoHwCursor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Software cursor (-nohwcursor)"
+            android:textColor="@color/pb_text_primary" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swNoSound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disable audio (-nosound)"
+            android:textColor="@color/pb_text_primary" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swDragPan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="One-finger drag camera pan"
+            android:textColor="@color/pb_text_primary" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swStylusHover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="S-Pen hover tooltips &amp; barrel right-click"
+            android:textColor="@color/pb_text_primary" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swHaptic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Haptic feedback"
+            android:textColor="@color/pb_text_primary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Extra Env Vars (KEY=VALUE ...)"
+            android:textColor="@color/pb_text_primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etExtraEnv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. WINEDEBUG=+gl TU_DEBUG=noconform"
+            android:inputType="text"
+            android:textColor="@color/pb_text_primary"
+            android:textColorHint="@color/pb_text_secondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnExportSaves"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="Export Saves"
+                android:textAllCaps="false"
+                android:textColor="@color/pb_gold"
+                app:cornerRadius="10dp"
+                app:strokeColor="@color/pb_stroke" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnImportSaves"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="Import Saves"
+                android:textAllCaps="false"
+                android:textColor="@color/pb_gold"
+                app:cornerRadius="10dp"
+                app:strokeColor="@color/pb_stroke" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:text="Save Settings"
+            android:textAllCaps="false"
+            android:textColor="@color/pb_bg"
+            android:textStyle="bold"
+            app:backgroundTint="@color/pb_gold"
+            app:cornerRadius="10dp" />
+
+    </LinearLayout>
+</ScrollView>

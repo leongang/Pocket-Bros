@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Bros</string>
+    <string name="subtitle">Battle Brothers • S26 Ultra Edition</string>
+    <string name="title_mods">Mods</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_logs">Logs</string>
+    <string name="btn_play">Play Battle Brothers</string>
+    <string name="btn_install_runtime">Download Runtime (~195 MB)</string>
+    <string name="btn_repair_runtime">Repair Runtime</string>
+    <string name="btn_import_zip">Import ZIP</string>
+    <string name="btn_import_folder">Import Folder</string>
+</resources>

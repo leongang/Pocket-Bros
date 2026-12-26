@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield silhouette -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M54,22 L78,30 L78,56 C78,70 67,81 54,87 C41,81 30,70 30,56 L30,30 Z" />
+    <path
+        android:fillColor="#1E1914"
+        android:pathData="M54,27 L73,33.5 L73,55.5 C73,67 64,76 54,81 C44,76 35,67 35,55.5 L35,33.5 Z" />
+    <!-- Heraldic cross -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M51,34 L57,34 L57,49 L68,49 L68,55 L57,55 L57,74 L51,74 L51,55 L40,55 L40,49 L51,49 Z" />
+</vector>

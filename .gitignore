@@ -1,0 +1,10 @@
+.gradle/
+build/
+app/build/
+app/.cxx/
+local.properties
+device_logs/
+tools/runtime_cache/
+*.iml
+.idea/
+*.apk

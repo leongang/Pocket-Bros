@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PocketBros" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/pb_gold</item>
+        <item name="colorOnPrimary">@color/pb_bg</item>
+        <item name="colorSecondary">@color/pb_gold_dark</item>
+        <item name="colorSurface">@color/pb_surface</item>
+        <item name="colorOnSurface">@color/pb_text_primary</item>
+        <item name="android:windowBackground">@color/pb_bg</item>
+        <item name="android:statusBarColor">@color/pb_bg</item>
+        <item name="android:navigationBarColor">@color/pb_bg</item>
+    </style>
+
+    <style name="Theme.PocketBros.Game" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>
