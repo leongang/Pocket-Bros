@@ -72,6 +72,11 @@ android {
     testOptions {
         unitTests.returnDefaultValues = true
     }
+
+    lint {
+        // Intentional: sideloaded Wine launcher must keep targetSdk 28 for imagefs execve().
+        disable 'ExpiredTargetSdkVersion'
+    }
 }
 
 dependencies {
