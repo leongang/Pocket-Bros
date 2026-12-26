@@ -2,7 +2,7 @@
 
 Play **Battle Brothers** right on your Android phone — no PC streaming, no cloud lag.
 
-Pocket Bros is a lightweight, RimDroid-style Android launcher built and tested on the **Samsung Galaxy S26 Ultra**. It runs the real PC version of Battle Brothers locally on your phone with smooth hardware-accelerated graphics, working game audio, touch and S-Pen controls, save importing, and mod support.
+Pocket Bros is a lightweight Android launcher built and tested on the **Samsung Galaxy S26 Ultra**. It runs the real PC version of Battle Brothers locally on your phone with smooth hardware-accelerated graphics, working game audio, touch and S-Pen controls, save importing, and mod support.
 
 ## Download & Install
 
